@@ -16,3 +16,4 @@
 ## リンク
 - [YouTube](https://www.youtube.com/@omochipopo_radio)
 - [RSS](feed.xml)
+- 第0回台本: https://omochipopo-radio.github.io/ep0.html
